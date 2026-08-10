@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# EEG datasets
+data/raw/
+data/processed/
+
+# Trained models
+models/*.pkl
+models/*.joblib
+models/*.pt
+models/*.h5
+
+# Generated reports
+reports/*.png
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
